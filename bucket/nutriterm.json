@@ -1,0 +1,32 @@
+{
+    "version": "1.0.0",
+    "description": "Open-source nutrition tracker that works offline",
+    "homepage": "https://nutriterm.com/",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Nutriterm/nutriterm/releases/download/v1.0.0/Nutriterm-1.0.0-Windows-x64.zip",
+            "hash": "342ed8b80983d047972b40dfeb50fb737e31003dc10fd0ee87fc64e693767e08"
+        }
+    },
+    "extract_dir": "Nutriterm",
+    "shortcuts": [
+        [
+            "nutriterm-desktop.exe",
+            "Nutriterm"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/Nutriterm/nutriterm"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Nutriterm/nutriterm/releases/download/v$version/Nutriterm-$version-Windows-x64.zip",
+                "hash": {
+                    "url": "$baseurl/SHA256SUMS"
+                }
+            }
+        }
+    }
+}
